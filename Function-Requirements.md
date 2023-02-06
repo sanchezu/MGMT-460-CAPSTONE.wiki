@@ -8,7 +8,7 @@ ID | Requirement | Priority | Comment
 --- | --- Find It | --- | ---
 4 | Users should be able to find (retrieve) one place they want to go based on certain parameters | Low | None
 5 | Users should be able to add that entry to their "wish list" | Low | None
---- | --- Travel Depository | --- | ---
+--- | --- Travel Repository | --- | ---
 6 | Users should be able to create/add an entry to one of three sections; "visited," "no visit," "wish list" | High | None
 7 | Users should be able to update an entry | Medium | None
 8 | Users should be able to delete an entry | High | None
